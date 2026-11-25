@@ -1,0 +1,37 @@
+{
+  "pages": [
+    {
+      "path": "pages/dispatch/index",
+      "style": { "navigationBarTitleText": "辎重调度", "navigationStyle": "custom" }
+    },
+    {
+      "path": "pages/dispatch/levels",
+      "style": { "navigationBarTitleText": "货单图册", "navigationStyle": "custom" }
+    },
+    {
+      "path": "pages/dispatch/game",
+      "style": { "navigationBarTitleText": "辎重调度", "navigationStyle": "custom", "disableScroll": true }
+    },
+    {
+      "path": "pages/dispatch/daily",
+      "style": { "navigationBarTitleText": "每日挑战", "navigationStyle": "custom" }
+    },
+    {
+      "path": "pages/dispatch/help",
+      "style": { "navigationBarTitleText": "规则", "navigationStyle": "custom" }
+    },
+    {
+      "path": "pages/dispatch/editor",
+      "style": { "navigationBarTitleText": "关卡编辑器", "navigationStyle": "custom" }
+    },
+    {
+      "path": "pages/dispatch/race",
+      "style": { "navigationBarTitleText": "双人竞速", "navigationStyle": "custom" }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "white",
+    "navigationBarBackgroundColor": "#0b120e",
+    "backgroundColor": "#0b120e"
+  }
+}

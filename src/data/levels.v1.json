@@ -1,0 +1,1458 @@
+{
+  "version": "1.0",
+  "note": "optimalValue 为构建期黄金值；运行期由 solver 复算，不信任本字段。goalValue = targetValue>0 ? targetValue : round(optimalValue*passRatio)",
+  "levels": [
+    {
+      "id": 1,
+      "name": "首车",
+      "chapter": 1,
+      "trips": 1,
+      "capacity": {
+        "weight": 100,
+        "volume": 50
+      },
+      "passRatio": 0.9,
+      "targetValue": 0,
+      "hints": 2,
+      "items": [
+        {
+          "id": "a",
+          "name": "粮袋",
+          "weight": 30,
+          "volume": 12,
+          "value": 40
+        },
+        {
+          "id": "b",
+          "name": "药材",
+          "weight": 10,
+          "volume": 8,
+          "value": 35
+        },
+        {
+          "id": "c",
+          "name": "布匹",
+          "weight": 20,
+          "volume": 15,
+          "value": 30
+        },
+        {
+          "id": "d",
+          "name": "铁器",
+          "weight": 40,
+          "volume": 10,
+          "value": 45
+        },
+        {
+          "id": "e",
+          "name": "陶罐",
+          "weight": 15,
+          "volume": 18,
+          "value": 25
+        }
+      ],
+      "optimalValue": 150
+    },
+    {
+      "id": 2,
+      "name": "备货",
+      "chapter": 1,
+      "trips": 1,
+      "capacity": {
+        "weight": 120,
+        "volume": 60
+      },
+      "passRatio": 0.9,
+      "targetValue": 0,
+      "hints": 2,
+      "items": [
+        {
+          "id": "a",
+          "name": "米包",
+          "weight": 35,
+          "volume": 14,
+          "value": 42
+        },
+        {
+          "id": "b",
+          "name": "盐包",
+          "weight": 12,
+          "volume": 6,
+          "value": 28
+        },
+        {
+          "id": "c",
+          "name": "皮革",
+          "weight": 22,
+          "volume": 16,
+          "value": 36
+        },
+        {
+          "id": "d",
+          "name": "工具",
+          "weight": 28,
+          "volume": 9,
+          "value": 40
+        },
+        {
+          "id": "e",
+          "name": "漆器",
+          "weight": 16,
+          "volume": 20,
+          "value": 32
+        }
+      ],
+      "optimalValue": 150
+    },
+    {
+      "id": 3,
+      "name": "点仓",
+      "chapter": 1,
+      "trips": 1,
+      "capacity": {
+        "weight": 100,
+        "volume": 40
+      },
+      "passRatio": 0.9,
+      "targetValue": 0,
+      "hints": 1,
+      "items": [
+        {
+          "id": "a",
+          "name": "粮袋",
+          "weight": 26,
+          "volume": 10,
+          "value": 34
+        },
+        {
+          "id": "b",
+          "name": "药材",
+          "weight": 9,
+          "volume": 7,
+          "value": 30
+        },
+        {
+          "id": "c",
+          "name": "铁器",
+          "weight": 30,
+          "volume": 8,
+          "value": 38
+        },
+        {
+          "id": "d",
+          "name": "布匹",
+          "weight": 18,
+          "volume": 13,
+          "value": 26
+        },
+        {
+          "id": "e",
+          "name": "陶罐",
+          "weight": 14,
+          "volume": 15,
+          "value": 22
+        },
+        {
+          "id": "f",
+          "name": "干肉",
+          "weight": 20,
+          "volume": 6,
+          "value": 28
+        }
+      ],
+      "optimalValue": 130
+    },
+    {
+      "id": 4,
+      "name": "满装",
+      "chapter": 1,
+      "trips": 1,
+      "capacity": {
+        "weight": 130,
+        "volume": 55
+      },
+      "passRatio": 0.9,
+      "targetValue": 0,
+      "hints": 1,
+      "items": [
+        {
+          "id": "a",
+          "name": "粮袋",
+          "weight": 30,
+          "volume": 11,
+          "value": 38
+        },
+        {
+          "id": "b",
+          "name": "药材",
+          "weight": 11,
+          "volume": 8,
+          "value": 34
+        },
+        {
+          "id": "c",
+          "name": "铁器",
+          "weight": 34,
+          "volume": 9,
+          "value": 42
+        },
+        {
+          "id": "d",
+          "name": "布匹",
+          "weight": 20,
+          "volume": 14,
+          "value": 28
+        },
+        {
+          "id": "e",
+          "name": "漆器",
+          "weight": 15,
+          "volume": 17,
+          "value": 30
+        },
+        {
+          "id": "f",
+          "name": "干肉",
+          "weight": 22,
+          "volume": 7,
+          "value": 30
+        }
+      ],
+      "optimalValue": 174
+    },
+    {
+      "id": 5,
+      "name": "压舱",
+      "chapter": 2,
+      "trips": 1,
+      "capacity": {
+        "weight": 90,
+        "volume": 36
+      },
+      "passRatio": 0.9,
+      "targetValue": 0,
+      "hints": 2,
+      "items": [
+        {
+          "id": "a",
+          "name": "铁块",
+          "weight": 38,
+          "volume": 6,
+          "value": 40
+        },
+        {
+          "id": "b",
+          "name": "棉包",
+          "weight": 12,
+          "volume": 18,
+          "value": 32
+        },
+        {
+          "id": "c",
+          "name": "粮袋",
+          "weight": 24,
+          "volume": 10,
+          "value": 30
+        },
+        {
+          "id": "d",
+          "name": "药材",
+          "weight": 8,
+          "volume": 7,
+          "value": 26
+        },
+        {
+          "id": "e",
+          "name": "木器",
+          "weight": 16,
+          "volume": 14,
+          "value": 24
+        }
+      ],
+      "optimalValue": 102
+    },
+    {
+      "id": 6,
+      "name": "虚实",
+      "chapter": 2,
+      "trips": 1,
+      "capacity": {
+        "weight": 100,
+        "volume": 38
+      },
+      "passRatio": 0.9,
+      "targetValue": 0,
+      "hints": 1,
+      "items": [
+        {
+          "id": "a",
+          "name": "铅锭",
+          "weight": 42,
+          "volume": 5,
+          "value": 44
+        },
+        {
+          "id": "b",
+          "name": "毛毡",
+          "weight": 10,
+          "volume": 19,
+          "value": 30
+        },
+        {
+          "id": "c",
+          "name": "米包",
+          "weight": 26,
+          "volume": 11,
+          "value": 30
+        },
+        {
+          "id": "d",
+          "name": "盐包",
+          "weight": 10,
+          "volume": 6,
+          "value": 22
+        },
+        {
+          "id": "e",
+          "name": "竹器",
+          "weight": 14,
+          "volume": 15,
+          "value": 24
+        },
+        {
+          "id": "f",
+          "name": "干鱼",
+          "weight": 18,
+          "volume": 8,
+          "value": 26
+        }
+      ],
+      "optimalValue": 122
+    },
+    {
+      "id": 7,
+      "name": "权衡",
+      "chapter": 2,
+      "trips": 1,
+      "capacity": {
+        "weight": 110,
+        "volume": 42
+      },
+      "passRatio": 0.9,
+      "targetValue": 0,
+      "hints": 1,
+      "items": [
+        {
+          "id": "a",
+          "name": "铜锭",
+          "weight": 40,
+          "volume": 7,
+          "value": 46
+        },
+        {
+          "id": "b",
+          "name": "丝绸",
+          "weight": 9,
+          "volume": 10,
+          "value": 38
+        },
+        {
+          "id": "c",
+          "name": "棉包",
+          "weight": 13,
+          "volume": 17,
+          "value": 28
+        },
+        {
+          "id": "d",
+          "name": "粮袋",
+          "weight": 25,
+          "volume": 10,
+          "value": 28
+        },
+        {
+          "id": "e",
+          "name": "药材",
+          "weight": 8,
+          "volume": 7,
+          "value": 24
+        },
+        {
+          "id": "f",
+          "name": "陶器",
+          "weight": 15,
+          "volume": 13,
+          "value": 22
+        }
+      ],
+      "optimalValue": 136
+    },
+    {
+      "id": 8,
+      "name": "两难",
+      "chapter": 2,
+      "trips": 1,
+      "capacity": {
+        "weight": 95,
+        "volume": 34
+      },
+      "passRatio": 0.9,
+      "targetValue": 0,
+      "hints": 1,
+      "items": [
+        {
+          "id": "a",
+          "name": "铁件",
+          "weight": 36,
+          "volume": 6,
+          "value": 38
+        },
+        {
+          "id": "b",
+          "name": "绸卷",
+          "weight": 8,
+          "volume": 11,
+          "value": 34
+        },
+        {
+          "id": "c",
+          "name": "毛包",
+          "weight": 11,
+          "volume": 18,
+          "value": 26
+        },
+        {
+          "id": "d",
+          "name": "粮包",
+          "weight": 22,
+          "volume": 9,
+          "value": 26
+        },
+        {
+          "id": "e",
+          "name": "漆匣",
+          "weight": 12,
+          "volume": 12,
+          "value": 22
+        },
+        {
+          "id": "f",
+          "name": "干果",
+          "weight": 16,
+          "volume": 7,
+          "value": 20
+        }
+      ],
+      "optimalValue": 118
+    },
+    {
+      "id": 9,
+      "name": "择一",
+      "chapter": 3,
+      "trips": 1,
+      "capacity": {
+        "weight": 100,
+        "volume": 45
+      },
+      "passRatio": 0.9,
+      "targetValue": 0,
+      "hints": 2,
+      "items": [
+        {
+          "id": "a",
+          "name": "兵器甲",
+          "weight": 30,
+          "volume": 10,
+          "value": 38,
+          "mutex": "m1"
+        },
+        {
+          "id": "b",
+          "name": "兵器乙",
+          "weight": 22,
+          "volume": 14,
+          "value": 32,
+          "mutex": "m1"
+        },
+        {
+          "id": "c",
+          "name": "粮袋",
+          "weight": 24,
+          "volume": 11,
+          "value": 30
+        },
+        {
+          "id": "d",
+          "name": "药材",
+          "weight": 10,
+          "volume": 8,
+          "value": 26
+        },
+        {
+          "id": "e",
+          "name": "布匹",
+          "weight": 18,
+          "volume": 13,
+          "value": 24
+        }
+      ],
+      "optimalValue": 118
+    },
+    {
+      "id": 10,
+      "name": "相斥",
+      "chapter": 3,
+      "trips": 1,
+      "capacity": {
+        "weight": 110,
+        "volume": 48
+      },
+      "passRatio": 0.9,
+      "targetValue": 0,
+      "hints": 1,
+      "items": [
+        {
+          "id": "a",
+          "name": "烈酒",
+          "weight": 16,
+          "volume": 8,
+          "value": 30,
+          "mutex": "m1"
+        },
+        {
+          "id": "b",
+          "name": "火药",
+          "weight": 12,
+          "volume": 6,
+          "value": 34,
+          "mutex": "m1"
+        },
+        {
+          "id": "c",
+          "name": "油脂",
+          "weight": 20,
+          "volume": 10,
+          "value": 28,
+          "mutex": "m2"
+        },
+        {
+          "id": "d",
+          "name": "胶料",
+          "weight": 14,
+          "volume": 9,
+          "value": 24,
+          "mutex": "m2"
+        },
+        {
+          "id": "e",
+          "name": "粮包",
+          "weight": 26,
+          "volume": 12,
+          "value": 28
+        },
+        {
+          "id": "f",
+          "name": "铁器",
+          "weight": 24,
+          "volume": 8,
+          "value": 26
+        }
+      ],
+      "optimalValue": 116
+    },
+    {
+      "id": 11,
+      "name": "取舍",
+      "chapter": 3,
+      "trips": 1,
+      "capacity": {
+        "weight": 95,
+        "volume": 40
+      },
+      "passRatio": 0.9,
+      "targetValue": 0,
+      "hints": 1,
+      "items": [
+        {
+          "id": "a",
+          "name": "重甲",
+          "weight": 34,
+          "volume": 8,
+          "value": 36,
+          "mutex": "m1"
+        },
+        {
+          "id": "b",
+          "name": "轻甲",
+          "weight": 18,
+          "volume": 14,
+          "value": 30,
+          "mutex": "m1"
+        },
+        {
+          "id": "c",
+          "name": "强弓",
+          "weight": 16,
+          "volume": 10,
+          "value": 28,
+          "mutex": "m2"
+        },
+        {
+          "id": "d",
+          "name": "硬弩",
+          "weight": 20,
+          "volume": 7,
+          "value": 30,
+          "mutex": "m2"
+        },
+        {
+          "id": "e",
+          "name": "箭簇",
+          "weight": 10,
+          "volume": 5,
+          "value": 18
+        },
+        {
+          "id": "f",
+          "name": "干粮",
+          "weight": 20,
+          "volume": 9,
+          "value": 22
+        }
+      ],
+      "optimalValue": 106
+    },
+    {
+      "id": 12,
+      "name": "禁配",
+      "chapter": 3,
+      "trips": 1,
+      "capacity": {
+        "weight": 120,
+        "volume": 50
+      },
+      "passRatio": 0.9,
+      "targetValue": 0,
+      "hints": 1,
+      "items": [
+        {
+          "id": "a",
+          "name": "硫磺",
+          "weight": 14,
+          "volume": 7,
+          "value": 26,
+          "mutex": "m1"
+        },
+        {
+          "id": "b",
+          "name": "硝石",
+          "weight": 16,
+          "volume": 6,
+          "value": 28,
+          "mutex": "m1"
+        },
+        {
+          "id": "c",
+          "name": "桐油",
+          "weight": 18,
+          "volume": 9,
+          "value": 26,
+          "mutex": "m2"
+        },
+        {
+          "id": "d",
+          "name": "漆料",
+          "weight": 12,
+          "volume": 10,
+          "value": 22,
+          "mutex": "m2"
+        },
+        {
+          "id": "e",
+          "name": "粮袋",
+          "weight": 26,
+          "volume": 12,
+          "value": 28
+        },
+        {
+          "id": "f",
+          "name": "药材",
+          "weight": 10,
+          "volume": 8,
+          "value": 24
+        },
+        {
+          "id": "g",
+          "name": "布包",
+          "weight": 16,
+          "volume": 13,
+          "value": 20
+        }
+      ],
+      "optimalValue": 126
+    },
+    {
+      "id": 13,
+      "name": "成组",
+      "chapter": 4,
+      "trips": 1,
+      "capacity": {
+        "weight": 110,
+        "volume": 48
+      },
+      "passRatio": 0.9,
+      "targetValue": 0,
+      "hints": 2,
+      "items": [
+        {
+          "id": "a",
+          "name": "案几",
+          "weight": 20,
+          "volume": 12,
+          "value": 26,
+          "bind": "g1"
+        },
+        {
+          "id": "b",
+          "name": "坐榻",
+          "weight": 18,
+          "volume": 14,
+          "value": 24,
+          "bind": "g1"
+        },
+        {
+          "id": "c",
+          "name": "粮袋",
+          "weight": 26,
+          "volume": 11,
+          "value": 30
+        },
+        {
+          "id": "d",
+          "name": "药材",
+          "weight": 10,
+          "volume": 8,
+          "value": 26
+        },
+        {
+          "id": "e",
+          "name": "布匹",
+          "weight": 16,
+          "volume": 12,
+          "value": 22
+        }
+      ],
+      "optimalValue": 106
+    },
+    {
+      "id": 14,
+      "name": "整箱",
+      "chapter": 4,
+      "trips": 1,
+      "capacity": {
+        "weight": 120,
+        "volume": 46
+      },
+      "passRatio": 0.9,
+      "targetValue": 0,
+      "hints": 1,
+      "items": [
+        {
+          "id": "a",
+          "name": "箱盖",
+          "weight": 10,
+          "volume": 6,
+          "value": 18,
+          "bind": "g1"
+        },
+        {
+          "id": "b",
+          "name": "箱体",
+          "weight": 18,
+          "volume": 12,
+          "value": 26,
+          "bind": "g1"
+        },
+        {
+          "id": "c",
+          "name": "卷轴甲",
+          "weight": 8,
+          "volume": 7,
+          "value": 20,
+          "bind": "g2"
+        },
+        {
+          "id": "d",
+          "name": "卷轴乙",
+          "weight": 8,
+          "volume": 7,
+          "value": 20,
+          "bind": "g2"
+        },
+        {
+          "id": "e",
+          "name": "粮包",
+          "weight": 26,
+          "volume": 12,
+          "value": 28
+        },
+        {
+          "id": "f",
+          "name": "铁器",
+          "weight": 22,
+          "volume": 8,
+          "value": 26
+        }
+      ],
+      "optimalValue": 112
+    },
+    {
+      "id": 15,
+      "name": "配套",
+      "chapter": 4,
+      "trips": 1,
+      "capacity": {
+        "weight": 100,
+        "volume": 44
+      },
+      "passRatio": 0.9,
+      "targetValue": 0,
+      "hints": 1,
+      "items": [
+        {
+          "id": "a",
+          "name": "车架",
+          "weight": 24,
+          "volume": 10,
+          "value": 28,
+          "bind": "g1"
+        },
+        {
+          "id": "b",
+          "name": "车轮",
+          "weight": 16,
+          "volume": 8,
+          "value": 20,
+          "bind": "g1"
+        },
+        {
+          "id": "c",
+          "name": "帐杆",
+          "weight": 12,
+          "volume": 9,
+          "value": 18,
+          "bind": "g2"
+        },
+        {
+          "id": "d",
+          "name": "帐布",
+          "weight": 10,
+          "volume": 13,
+          "value": 18,
+          "bind": "g2"
+        },
+        {
+          "id": "e",
+          "name": "干粮",
+          "weight": 20,
+          "volume": 9,
+          "value": 24
+        },
+        {
+          "id": "f",
+          "name": "陶罐",
+          "weight": 14,
+          "volume": 12,
+          "value": 18
+        }
+      ],
+      "optimalValue": 90
+    },
+    {
+      "id": 16,
+      "name": "大件",
+      "chapter": 4,
+      "trips": 1,
+      "capacity": {
+        "weight": 110,
+        "volume": 48
+      },
+      "passRatio": 0.9,
+      "targetValue": 0,
+      "hints": 1,
+      "items": [
+        {
+          "id": "a",
+          "name": "鼎身",
+          "weight": 30,
+          "volume": 12,
+          "value": 34,
+          "bind": "g1"
+        },
+        {
+          "id": "b",
+          "name": "鼎耳",
+          "weight": 10,
+          "volume": 5,
+          "value": 14,
+          "bind": "g1"
+        },
+        {
+          "id": "c",
+          "name": "屏风扇",
+          "weight": 12,
+          "volume": 11,
+          "value": 20,
+          "bind": "g2"
+        },
+        {
+          "id": "d",
+          "name": "屏风框",
+          "weight": 10,
+          "volume": 8,
+          "value": 16,
+          "bind": "g2"
+        },
+        {
+          "id": "e",
+          "name": "粮袋",
+          "weight": 24,
+          "volume": 10,
+          "value": 26
+        },
+        {
+          "id": "f",
+          "name": "药材",
+          "weight": 9,
+          "volume": 7,
+          "value": 22
+        },
+        {
+          "id": "g",
+          "name": "布包",
+          "weight": 15,
+          "volume": 12,
+          "value": 18
+        }
+      ],
+      "optimalValue": 114
+    },
+    {
+      "id": 17,
+      "name": "首往返",
+      "chapter": 5,
+      "trips": 2,
+      "capacity": {
+        "weight": 80,
+        "volume": 36
+      },
+      "passRatio": 0.9,
+      "targetValue": 0,
+      "hints": 2,
+      "items": [
+        {
+          "id": "a",
+          "name": "粮袋",
+          "weight": 26,
+          "volume": 11,
+          "value": 30
+        },
+        {
+          "id": "b",
+          "name": "铁器",
+          "weight": 24,
+          "volume": 8,
+          "value": 28
+        },
+        {
+          "id": "c",
+          "name": "布匹",
+          "weight": 18,
+          "volume": 13,
+          "value": 24
+        },
+        {
+          "id": "d",
+          "name": "药材",
+          "weight": 10,
+          "volume": 8,
+          "value": 22
+        },
+        {
+          "id": "e",
+          "name": "陶罐",
+          "weight": 14,
+          "volume": 12,
+          "value": 18
+        }
+      ],
+      "optimalValue": 122
+    },
+    {
+      "id": 18,
+      "name": "分运",
+      "chapter": 5,
+      "trips": 2,
+      "capacity": {
+        "weight": 85,
+        "volume": 38
+      },
+      "passRatio": 0.9,
+      "targetValue": 0,
+      "hints": 1,
+      "items": [
+        {
+          "id": "a",
+          "name": "铁件",
+          "weight": 30,
+          "volume": 7,
+          "value": 32
+        },
+        {
+          "id": "b",
+          "name": "棉包",
+          "weight": 12,
+          "volume": 16,
+          "value": 24
+        },
+        {
+          "id": "c",
+          "name": "粮包",
+          "weight": 24,
+          "volume": 10,
+          "value": 26
+        },
+        {
+          "id": "d",
+          "name": "漆器",
+          "weight": 14,
+          "volume": 12,
+          "value": 22
+        },
+        {
+          "id": "e",
+          "name": "干肉",
+          "weight": 18,
+          "volume": 7,
+          "value": 22
+        },
+        {
+          "id": "f",
+          "name": "药材",
+          "weight": 8,
+          "volume": 6,
+          "value": 18
+        }
+      ],
+      "optimalValue": 144
+    },
+    {
+      "id": 19,
+      "name": "排车",
+      "chapter": 5,
+      "trips": 2,
+      "capacity": {
+        "weight": 90,
+        "volume": 40
+      },
+      "passRatio": 0.9,
+      "targetValue": 0,
+      "hints": 1,
+      "items": [
+        {
+          "id": "a",
+          "name": "铜锭",
+          "weight": 32,
+          "volume": 7,
+          "value": 34
+        },
+        {
+          "id": "b",
+          "name": "毛毡",
+          "weight": 11,
+          "volume": 17,
+          "value": 22
+        },
+        {
+          "id": "c",
+          "name": "米包",
+          "weight": 25,
+          "volume": 11,
+          "value": 26
+        },
+        {
+          "id": "d",
+          "name": "竹器",
+          "weight": 13,
+          "volume": 13,
+          "value": 20
+        },
+        {
+          "id": "e",
+          "name": "盐包",
+          "weight": 10,
+          "volume": 6,
+          "value": 18
+        },
+        {
+          "id": "f",
+          "name": "干果",
+          "weight": 16,
+          "volume": 7,
+          "value": 20
+        },
+        {
+          "id": "g",
+          "name": "药材",
+          "weight": 8,
+          "volume": 7,
+          "value": 18
+        }
+      ],
+      "optimalValue": 158
+    },
+    {
+      "id": 20,
+      "name": "双线",
+      "chapter": 5,
+      "trips": 2,
+      "capacity": {
+        "weight": 95,
+        "volume": 42
+      },
+      "passRatio": 0.9,
+      "targetValue": 0,
+      "hints": 1,
+      "items": [
+        {
+          "id": "a",
+          "name": "铁件",
+          "weight": 30,
+          "volume": 6,
+          "value": 32
+        },
+        {
+          "id": "b",
+          "name": "绸卷",
+          "weight": 9,
+          "volume": 10,
+          "value": 28
+        },
+        {
+          "id": "c",
+          "name": "粮袋",
+          "weight": 24,
+          "volume": 10,
+          "value": 24
+        },
+        {
+          "id": "d",
+          "name": "木器",
+          "weight": 15,
+          "volume": 13,
+          "value": 20
+        },
+        {
+          "id": "e",
+          "name": "干鱼",
+          "weight": 17,
+          "volume": 8,
+          "value": 20
+        },
+        {
+          "id": "f",
+          "name": "陶罐",
+          "weight": 13,
+          "volume": 11,
+          "value": 16
+        },
+        {
+          "id": "g",
+          "name": "药材",
+          "weight": 8,
+          "volume": 6,
+          "value": 18
+        }
+      ],
+      "optimalValue": 158
+    },
+    {
+      "id": 21,
+      "name": "编队",
+      "chapter": 6,
+      "trips": 2,
+      "capacity": {
+        "weight": 85,
+        "volume": 38
+      },
+      "passRatio": 0.9,
+      "targetValue": 0,
+      "hints": 1,
+      "items": [
+        {
+          "id": "a",
+          "name": "兵器甲",
+          "weight": 26,
+          "volume": 9,
+          "value": 28,
+          "mutex": "m1"
+        },
+        {
+          "id": "b",
+          "name": "兵器乙",
+          "weight": 18,
+          "volume": 13,
+          "value": 24,
+          "mutex": "m1"
+        },
+        {
+          "id": "c",
+          "name": "粮袋",
+          "weight": 24,
+          "volume": 11,
+          "value": 24
+        },
+        {
+          "id": "d",
+          "name": "车架",
+          "weight": 20,
+          "volume": 9,
+          "value": 22,
+          "bind": "g1"
+        },
+        {
+          "id": "e",
+          "name": "车轮",
+          "weight": 14,
+          "volume": 7,
+          "value": 16,
+          "bind": "g1"
+        },
+        {
+          "id": "f",
+          "name": "药材",
+          "weight": 9,
+          "volume": 7,
+          "value": 18
+        }
+      ],
+      "optimalValue": 132
+    },
+    {
+      "id": 22,
+      "name": "分舱",
+      "chapter": 6,
+      "trips": 2,
+      "capacity": {
+        "weight": 90,
+        "volume": 40
+      },
+      "passRatio": 0.9,
+      "targetValue": 0,
+      "hints": 1,
+      "items": [
+        {
+          "id": "a",
+          "name": "烈酒",
+          "weight": 15,
+          "volume": 8,
+          "value": 24,
+          "mutex": "m1"
+        },
+        {
+          "id": "b",
+          "name": "火药",
+          "weight": 11,
+          "volume": 6,
+          "value": 26,
+          "mutex": "m1"
+        },
+        {
+          "id": "c",
+          "name": "箱盖",
+          "weight": 9,
+          "volume": 5,
+          "value": 14,
+          "bind": "g1"
+        },
+        {
+          "id": "d",
+          "name": "箱体",
+          "weight": 16,
+          "volume": 11,
+          "value": 22,
+          "bind": "g1"
+        },
+        {
+          "id": "e",
+          "name": "粮包",
+          "weight": 25,
+          "volume": 11,
+          "value": 24
+        },
+        {
+          "id": "f",
+          "name": "铁器",
+          "weight": 22,
+          "volume": 8,
+          "value": 22
+        },
+        {
+          "id": "g",
+          "name": "布匹",
+          "weight": 14,
+          "volume": 12,
+          "value": 18
+        }
+      ],
+      "optimalValue": 150
+    },
+    {
+      "id": 23,
+      "name": "协运",
+      "chapter": 6,
+      "trips": 2,
+      "capacity": {
+        "weight": 95,
+        "volume": 42
+      },
+      "passRatio": 0.9,
+      "targetValue": 0,
+      "hints": 1,
+      "items": [
+        {
+          "id": "a",
+          "name": "重甲",
+          "weight": 28,
+          "volume": 8,
+          "value": 28,
+          "mutex": "m1"
+        },
+        {
+          "id": "b",
+          "name": "轻甲",
+          "weight": 16,
+          "volume": 13,
+          "value": 22,
+          "mutex": "m1"
+        },
+        {
+          "id": "c",
+          "name": "帐杆",
+          "weight": 11,
+          "volume": 8,
+          "value": 16,
+          "bind": "g1"
+        },
+        {
+          "id": "d",
+          "name": "帐布",
+          "weight": 10,
+          "volume": 12,
+          "value": 16,
+          "bind": "g1"
+        },
+        {
+          "id": "e",
+          "name": "强弓",
+          "weight": 14,
+          "volume": 9,
+          "value": 22,
+          "mutex": "m2"
+        },
+        {
+          "id": "f",
+          "name": "硬弩",
+          "weight": 18,
+          "volume": 7,
+          "value": 24,
+          "mutex": "m2"
+        },
+        {
+          "id": "g",
+          "name": "干粮",
+          "weight": 18,
+          "volume": 8,
+          "value": 18
+        }
+      ],
+      "optimalValue": 146
+    },
+    {
+      "id": 24,
+      "name": "大营",
+      "chapter": 6,
+      "trips": 2,
+      "capacity": {
+        "weight": 100,
+        "volume": 44
+      },
+      "passRatio": 0.9,
+      "targetValue": 0,
+      "hints": 1,
+      "items": [
+        {
+          "id": "a",
+          "name": "铜锭",
+          "weight": 30,
+          "volume": 7,
+          "value": 30,
+          "mutex": "m1"
+        },
+        {
+          "id": "b",
+          "name": "丝绸",
+          "weight": 8,
+          "volume": 10,
+          "value": 26,
+          "mutex": "m1"
+        },
+        {
+          "id": "c",
+          "name": "鼎身",
+          "weight": 26,
+          "volume": 11,
+          "value": 26,
+          "bind": "g1"
+        },
+        {
+          "id": "d",
+          "name": "鼎耳",
+          "weight": 9,
+          "volume": 5,
+          "value": 12,
+          "bind": "g1"
+        },
+        {
+          "id": "e",
+          "name": "粮袋",
+          "weight": 22,
+          "volume": 10,
+          "value": 22
+        },
+        {
+          "id": "f",
+          "name": "药材",
+          "weight": 8,
+          "volume": 7,
+          "value": 18
+        },
+        {
+          "id": "g",
+          "name": "漆器",
+          "weight": 13,
+          "volume": 11,
+          "value": 18
+        },
+        {
+          "id": "h",
+          "name": "布包",
+          "weight": 12,
+          "volume": 10,
+          "value": 14
+        }
+      ],
+      "optimalValue": 166
+    }
+  ]
+}
