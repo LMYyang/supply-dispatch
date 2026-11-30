@@ -27,6 +27,12 @@ body {
 }
 
 /* 通用按钮 */
+/* 统一 border-box：这些按钮常配 width:100% 使用，不设的话 padding/border 会把盒子撑出容器 */
+.btn-primary,
+.btn-secondary,
+.btn-ghost {
+  box-sizing: border-box;
+}
 .btn-primary {
   background: linear-gradient(180deg, #c99a3a, #8a6420);
   color: #fbf3df;
